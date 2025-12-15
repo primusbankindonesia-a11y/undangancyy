@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Undangan ke Starbucks Reserve Land’s End — 20 Desember 2025</title>
+  <meta name="description" content="Undangan hangout ke Starbucks Reserve Land’s End pada 20 Desember 2025." />
+
+  <style>
+    :root{
+      --bg:#0b0f14;
+      --card:#111826;
+      --text:#e7edf6;
+      --muted:#aab6c5;
+      --accent:#7c5cff;
+      --ok:#22c55e;
+      --no:#ef4444;
+      --ring: rgba(124,92,255,.35);
+      --shadow: 0 22px 70px rgba(0,0,0,.55);
+      --radius: 18px;
+      --hero-bg: none;
+    }
+
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans", "Helvetica Neue", sans-serif;
+      color:var(--text);
+      background: radial-gradient(900px 500px at 20% 10%, rgba(124,92,255,.18), transparent 60%),
+                  radial-gradient(700px 450px at 90% 30%, rgba(34,197,94,.12), transparent 55%),
+                  radial-gradient(900px 550px at 50% 120%, rgba(59,130,246,.14), transparent 60%),
+                  var(--bg);
+      min-height:100svh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:28px;
+    }
+
+    .wrap{ width:min(1020px, 100%); display:grid; gap:18px; }
+    .top{ display:grid; grid-template-columns: 1.15fr .85fr; gap:18px; }
+    @media (max-width: 900px){ .top{grid-template-columns:1fr} }
+
+    .card{
+      background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.02));
+      border: 1px solid rgba(255,255,255,.10);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow:hidden;
+    }
+
+    .hero{
+      position:relative;
+      min-height: 420px;
+      padding: 24px;
+      background:
+        linear-gradient(180deg, rgba(0,0,0,.15), rgba(0,0,0,.70)),
+        var(--hero-bg);
+      background-size: cover;
+      background-position: center;
+    }
+    .hero::after{
+      content:"";
+      position:absolute; inset:0;
+      background: radial-gradient(900px 500px at 10% 10%, rgba(124,92,255,.20), transparent 55%),
+                  radial-gradient(700px 450px at 90% 20%, rgba(34,197,94,.12), transparent 55%);
+      pointer-events:none;
+      mix-blend-mode: screen;
+      opacity:.85;
+    }
+    .hero > *{ position:relative; z-index:1; }
+
+    .badge{
+      display:inline-flex; align-items:center; gap:10px;
+      padding:10px 12px; border-radius:999px;
+      background: rgba(124,92,255,.14);
+      border: 1px solid rgba(124,92,255,.28);
+      font-size: 13px;
+      letter-spacing:.2px;
+      backdrop-filter: blur(6px);
+    }
+    .dot{
+      width:10px;height:10px;border-radius:50%;
+      background: var(--accent);
+      box-shadow: 0 0 0 6px rgba(124,92,255,.15);
+    }
+
+    h1{
+      margin:14px 0 8px;
+      font-size: clamp(28px, 3.2vw, 44px);
+      line-height:1.08;
+      text-shadow: 0 10px 35px rgba(0,0,0,.55);
+    }
+    .sub{
+      margin:0;
+      color: rgba(231,237,246,.88);
+      font-size: 15.5px;
+      line-height:1.6;
+      max-width: 66ch;
+      text-shadow: 0 10px 35px rgba(0,0,0,.45);
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:12px;
+      margin-top:18px;
+    }
+    @media (max-width: 560px){ .grid{grid-template-columns:1fr} }
+
+    .mini{
+      padding:14px 14px 13px;
+      background: rgba(17,24,38,.62);
+      border: 1px solid rgba(255,255,255,.10);
+      border-radius: 14px;
+      backdrop-filter: blur(8px);
+    }
+    .k{
+      color: rgba(170,182,197,.95);
+      font-size: 12px;
+      letter-spacing:.4px;
+      text-transform: uppercase;
+      margin-bottom:6px;
+    }
+    .v{ font-size: 15px; line-height:1.45; }
+    .mono{font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;}
+
+    .side{
+      padding:18px;
+      display:flex;
+      flex-direction:column;
+      gap:14px;
+    }
+
+    .profile{
+      display:flex;
+      gap:12px;
+      align-items:center;
+      padding:14px;
+      border-radius: 16px;
+      background: rgba(255,255,255,.04);
+      border: 1px solid rgba(255,255,255,.10);
+    }
+    .avatar{
+      width:70px; height:70px; flex:0 0 70px;
+      border-radius: 16px;
+      overflow:hidden;
+      border: 1px solid rgba(255,255,255,.14);
+      box-shadow: 0 14px 40px rgba(0,0,0,.35);
+      background: rgba(0,0,0,.25);
+    }
+    .avatar img{
+      width:100%; height:100%;
+      object-fit: cover;
+      object-position: center;
+      display:block;
+      filter: saturate(1.05) contrast(1.03);
+    }
+    .pname{ font-weight:750; margin:0; font-size:15px; }
+    .pline{ margin:4px 0 0; color: var(--muted); font-size:12.5px; line-height:1.4; }
+
+    .count{
+      padding:16px;
+      border-radius: 16px;
+      background: rgba(124,92,255,.10);
+      border: 1px solid rgba(124,92,255,.22);
+    }
+    .count h2{ margin:0 0 6px; font-size: 16px; }
+    .small{ font-size:12.5px; color:var(--muted); line-height:1.5; margin:0; }
+
+    .timer{
+      display:grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap:10px;
+      margin-top:10px;
+    }
+    .tbox{
+      background: rgba(0,0,0,.22);
+      border: 1px solid rgba(255,255,255,.10);
+      border-radius: 14px;
+      padding:12px 10px;
+      text-align:center;
+    }
+    .num{font-size: 22px; font-weight: 780;}
+    .lbl{font-size: 12px; color: var(--muted); margin-top:2px;}
+
+    .actions{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:10px;
+    }
+    @media (max-width: 450px){ .actions{grid-template-columns:1fr} }
+
+    button, a.btn{
+      appearance:none;
+      border: 1px solid rgba(255,255,255,.14);
+      background: rgba(255,255,255,.06);
+      color: var(--text);
+      border-radius: 14px;
+      padding: 12px 12px;
+      font-weight: 700;
+      cursor:pointer;
+      text-decoration:none;
+      text-align:center;
+      transition: transform .08s ease, box-shadow .15s ease, border-color .15s ease;
+    }
+    button:hover, a.btn:hover{
+      transform: translateY(-1px);
+      border-color: rgba(255,255,255,.22);
+      box-shadow: 0 0 0 6px rgba(255,255,255,.04);
+    }
+    .primary{
+      background: rgba(124,92,255,.22);
+      border-color: rgba(124,92,255,.45);
+    }
+    .primary:hover{ box-shadow: 0 0 0 8px var(--ring); }
+    .ok{ background: rgba(34,197,94,.18); border-color: rgba(34,197,94,.42); }
+    .no{ background: rgba(239,68,68,.14); border-color: rgba(239,68,68,.38); }
+
+    .divider{ height:1px; background:rgba(255,255,255,.08); margin:6px 0; }
+
+    .foot{
+      padding:18px 22px;
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:space-between;
+      gap:10px;
+      border-top: 1px solid rgba(255,255,255,.08);
+      background: rgba(0,0,0,.12);
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .pill{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      padding:9px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.04);
+    }
+    .toast{
+      position: fixed;
+      bottom: 18px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(17,24,38,.92);
+      border: 1px solid rgba(255,255,255,.12);
+      color: var(--text);
+      padding: 10px 12px;
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+      font-size: 13px;
+      opacity: 0;
+      pointer-events:none;
+      transition: opacity .18s ease, transform .18s ease;
+    }
+    .toast.show{
+      opacity: 1;
+      transform: translateX(-50%) translateY(-2px);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <div class="top">
+      <section class="card hero" aria-label="Undangan">
+        <div class="badge"><span class="dot"></span> Undangan Hangout</div>
+
+        <h1 id="title">Hei <span id="friendNick">Cyy,</span>, Ayo ke <span id="placeNameH">Starbucks Reserve Land’s End</span>!</h1>
+        <p class="sub" id="subtitle">
+          Aku pingin ngajak kamu hangout santai, ngobrol, dan rayain aku abis sidang.
+          Kalau kamu bisa, kabarin ya biar aku bisa atur jamnya.
+        </p>
+
+        <div class="grid" role="list">
+          <div class="mini" role="listitem">
+            <div class="k">Tanggal</div>
+            <div class="v"><strong>Sabtu, 20 Desember 2025</strong></div>
+          </div>
+          <div class="mini" role="listitem">
+            <div class="k">Waktu</div>
+            <div class="v"><strong><span id="timeText">16:30</span> WIB</strong> (bisa fleksibel)</div>
+          </div>
+          <div class="mini" role="listitem">
+            <div class="k">Tempat</div>
+            <div class="v">
+              <strong id="placeNameGrid">Starbucks Reserve Land’s End</strong>
+              <span class="mono">—</span>
+              <span id="cityText">Land’s End PIK 2 (Dadap, Tangerang)</span>
+            </div>
+          </div>
+          <div class="mini" role="listitem">
+            <div class="k">Note</div>
+            <div class="v">Aku tunggu kabar kamu ya ✨</div>
+          </div>
+        </div>
+      </section>
+
+      <aside class="card side" aria-label="RSVP">
+        <div class="profile">
+          <div class="avatar">
+            <img id="personImg" alt="Foto orang yang diundang" />
+          </div>
+          <div>
+            <p class="pname">Untuk: <span id="friendFullName">Chinkamalia P.</span></p>
+            <p class="pline" id="fromLine">— dari Primusk</p>
+          </div>
+        </div>
+
+        <div class="count">
+          <h2>Countdown ke tanggalnya</h2>
+          <p class="small">Biar makin kebayang: tinggal berapa lama lagi sebelum kita ketemu.</p>
+          <div class="timer" aria-live="polite">
+            <div class="tbox"><div class="num" id="d">—</div><div class="lbl">Hari</div></div>
+            <div class="tbox"><div class="num" id="h">—</div><div class="lbl">Jam</div></div>
+            <div class="tbox"><div class="num" id="m">—</div><div class="lbl">Menit</div></div>
+            <div class="tbox"><div class="num" id="s">—</div><div class="lbl">Detik</div></div>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button class="primary" id="btnCalendar">+ Simpan ke Kalender</button>
+          <a class="btn" id="btnMaps" target="_blank" rel="noopener">Buka di Google Maps</a>
+          <button class="ok" id="btnYes">✅ Aku bisa</button>
+          <button class="no" id="btnNo">❌ Belum bisa</button>
+        </div>
+
+        <div class="divider"></div>
+        <p class="small"><strong>Kalau jamnya mau digeser</strong>, tinggal bilang aja. Yang penting kita ketemu.</p>
+      </aside>
+    </div>
+
+    <footer class="card foot" aria-label="Info tambahan">
+      <div class="pill">📅 20 Des 2025</div>
+      <div class="pill">☕ <span id="placeNameFooter">Starbucks Reserve Land’s End</span></div>
+      <div class="pill">💬 RSVP biar aman</div>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast">Tersalin ✅</div>
+
+  <script>
+    // =========================
+    // UBAH DETAIL DI SINI
+    // =========================
+    const INVITER_NAME = "Primusk";
+    const FRIEND_NICKNAME  = "Cyy";
+    const FRIEND_FULLNAME  = "Chinkamalia P.";
+    const START_TIME_WIB   = "19:00";
+
+    const PLACE_NAME = "Starbucks Reserve Land’s End (PIK 2)";
+    const CITY_TEXT  = "Land’s End PIK 2 (Dadap, Tangerang)";
+
+    // FOTO (wajib ada di folder yang sama dengan index.html)
+    const PLACE_PHOTO  = "starbucks.jpg";
+    const PERSON_PHOTO = "person.jpg";
+
+    // RSVP WhatsApp kamu
+    const RSVP_WHATSAPP_NUMBER = "6281389231210";
+    const RSVP_EMAIL = "";
+
+    // MAPS (pakai nama + alamat biar lebih tepat)
+    const MAPS_QUERY =
+      "Starbucks Reserve Land's End PIK 2, Jalan Pasir Putih 1, Dadap, Tangerang 15330";
+
+    // Waktu event (WIB)
+    const EVENT_START = { y: 2025, mo: 12, d: 20, hh: 19, mm: 0 };
+    const EVENT_END   = { y: 2025, mo: 12, d: 20, hh: 21, mm: 0 };
+
+    function pad(n){ return String(n).padStart(2,"0"); }
+    function makeDateWIB({y, mo, d, hh, mm}) {
+      const utc = Date.UTC(y, mo - 1, d, hh - 7, mm, 0);
+      return new Date(utc);
+    }
+    const startDate = makeDateWIB(EVENT_START);
+    const endDate   = makeDateWIB(EVENT_END);
+
+    // Inject text
+    document.getElementById("friendNick").textContent = FRIEND_NICKNAME;
+    document.getElementById("friendFullName").textContent = FRIEND_FULLNAME;
+    document.getElementById("timeText").textContent = START_TIME_WIB;
+
+    document.getElementById("placeNameH").textContent = PLACE_NAME;
+    document.getElementById("placeNameGrid").textContent = PLACE_NAME;
+    document.getElementById("placeNameFooter").textContent = PLACE_NAME;
+    document.getElementById("cityText").textContent = CITY_TEXT;
+
+    document.getElementById("fromLine").textContent = `— dari ${INVITER_NAME}`;
+
+    // Set photos
+    document.documentElement.style.setProperty("--hero-bg", `url('${PLACE_PHOTO}')`);
+    document.getElementById("personImg").src = PERSON_PHOTO;
+
+    // Maps link
+    const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(MAPS_QUERY)}`;
+    document.getElementById("btnMaps").href = mapsUrl;
+
+    // Countdown
+    const elD = document.getElementById("d");
+    const elH = document.getElementById("h");
+    const elM = document.getElementById("m");
+    const elS = document.getElementById("s");
+
+    function tick(){
+      const now = new Date();
+      const diff = startDate - now;
+      if (diff <= 0){
+        elD.textContent = "0";
+        elH.textContent = "00";
+        elM.textContent = "00";
+        elS.textContent = "00";
+        return;
+      }
+      const totalSeconds = Math.floor(diff / 1000);
+      const days = Math.floor(totalSeconds / 86400);
+      const hours = Math.floor((totalSeconds % 86400) / 3600);
+      const mins = Math.floor((totalSeconds % 3600) / 60);
+      const secs = totalSeconds % 60;
+
+      elD.textContent = days;
+      elH.textContent = pad(hours);
+      elM.textContent = pad(mins);
+      elS.textContent = pad(secs);
+    }
+    tick();
+    setInterval(tick, 1000);
+
+    // ICS
+    function formatICSDateWIB(dateObj){
+      const y = dateObj.getUTCFullYear();
+      const mo = pad(dateObj.getUTCMonth()+1);
+      const d  = pad(dateObj.getUTCDate());
+      const hh = pad(dateObj.getUTCHours()+7);
+      const mm = pad(dateObj.getUTCMinutes());
+      return `${y}${mo}${d}T${hh}${mm}00`;
+    }
+
+    function downloadICS(){
+      const dtStart = formatICSDateWIB(startDate);
+      const dtEnd   = formatICSDateWIB(endDate);
+      const uid = `landsend-${Date.now()}@invite`;
+
+      const lines = [
+        "BEGIN:VCALENDAR",
+        "VERSION:2.0",
+        "PRODID:-//Invite Starbucks Reserve Land's End//ID",
+        "CALSCALE:GREGORIAN",
+        "METHOD:PUBLISH",
+        "BEGIN:VEVENT",
+        `UID:${uid}`,
+        `DTSTART;TZID=Asia/Jakarta:${dtStart}`,
+        `DTEND;TZID=Asia/Jakarta:${dtEnd}`,
+        "SUMMARY:Hangout di Starbucks Reserve Land’s End",
+        `LOCATION:${MAPS_QUERY}`,
+        "DESCRIPTION:Ketemu santai, ngobrol, dan minum kopi bareng. RSVP lewat tombol di halaman undangan.",
+        "END:VEVENT",
+        "END:VCALENDAR"
+      ];
+
+      const blob = new Blob([lines.join("\r\n")], { type: "text/calendar;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "Undangan_StarbucksReserve_LandsEnd_20Des2025.ics";
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+    }
+    document.getElementById("btnCalendar").addEventListener("click", downloadICS);
+
+    // RSVP
+    const toast = document.getElementById("toast");
+    function showToast(msg){
+      toast.textContent = msg;
+      toast.classList.add("show");
+      setTimeout(()=>toast.classList.remove("show"), 1400);
+    }
+
+    function openRSVP(message){
+      const text = encodeURIComponent(message);
+
+      if (RSVP_WHATSAPP_NUMBER) {
+        const wa = `https://wa.me/${RSVP_WHATSAPP_NUMBER}?text=${text}`;
+        window.open(wa, "_blank", "noopener");
+        return;
+      }
+      if (RSVP_EMAIL) {
+        const mail = `mailto:${RSVP_EMAIL}?subject=${encodeURIComponent("RSVP Starbucks Reserve Land’s End (20 Des 2025)")}&body=${text}`;
+        window.location.href = mail;
+        return;
+      }
+      navigator.clipboard?.writeText(message).then(()=>{
+        showToast("Pesan RSVP tersalin ✅");
+      }).catch(()=>{
+        showToast("Gagal salin. Copy manual ya.");
+        alert(message);
+      });
+    }
+
+    document.getElementById("btnYes").addEventListener("click", () => {
+      const msg = `Hai ${INVITER_NAME}! Aku bisa ikut ke Starbucks Reserve Land’s End, Sabtu 20 Desember 2025 jam ${START_TIME_WIB} WIB.`;
+      openRSVP(msg);
+    });
+
+    document.getElementById("btnNo").addEventListener("click", () => {
+      const msg = `Hai ${INVITER_NAME}! Aku belum bisa untuk 20 Desember 2025. Bisa reschedule?`;
+      openRSVP(msg);
+    });
+  </script>
+</body>
+</html>
